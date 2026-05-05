@@ -7,5 +7,5 @@
 | 9/5/26 | Saturday | Use AI tool to ask for the criteria it uses to assess website design | |
 | 10/5/26 | Sunday | Put the information in a tabular form, rate the companies based on given criteria. | |
 | 11/5/26 | Monday | Write down what I liked about each company's website. | |
-| 12/5/26 | Tuesday |  | |
+| 12/5/26 | Tuesday | Finish and then submit the project. | |
 

@@ -1,7 +1,6 @@
 | Days | Work |
 | -------- | -------- |
-| Row 1, Col 1 | Row 1, Col 2 |
-| Row 2, Col 1 | Row 2, Col 2 |
-| Row 3, Col 1 | Row 3, Col 2 |
-| Row 4, Col 1 | Row 4, Col 2 | 
-| Row 5, Col 1 | Row 5, Col 2 |
+| Tuesday | GitHub setup |
+| Wednesday | Start with Task 1 |
+| Thursday | Continue with Task 1 |
+| Friday | Finish Task 1 | 

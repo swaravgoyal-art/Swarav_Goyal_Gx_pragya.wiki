@@ -1,7 +1,7 @@
 | Date | Day | Activities | Status |
 | -------- | --------  | -------- | -------- |
 | 5/5/26 | Tuesday | GitHub setup. | Completed |
-| 6/5/26 | Wednesday | Search 15 company websites. | |
+| 6/5/26 | Wednesday | Search 15 company websites. | Completed |
 | 7/5/26 | Thursday | Search 10 company websites. | |
 | 8/5/26 | Friday | Select my top 3 favourite company websites, create a list of the companies. | |
 | 9/5/26 | Saturday | Use AI tool to ask for the criteria it uses to assess website design | |

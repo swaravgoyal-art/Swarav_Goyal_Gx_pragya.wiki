@@ -1,4 +1,4 @@
-Welcome to the Swarav_Goyal_Gx_pragya wiki!
+![alt](url)Welcome to the Swarav_Goyal_Gx_pragya wiki!
 
 # Swarav Goyal  
 **10th Grade Student Intern**

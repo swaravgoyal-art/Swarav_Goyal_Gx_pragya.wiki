@@ -1,5 +1,5 @@
 | Sr no. | Company | Visual Vibe | Speed to Cart | Search Accuracy | Real-World Fit | The Thumb Test | Trust Signals | Overall Average |
-| 1. | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 | 2. | Louis Vuitton |
 | 3. | Chanel |
 | 4. | Hermes |

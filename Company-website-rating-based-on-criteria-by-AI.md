@@ -1,27 +1,27 @@
 | Sr no. | Company | Visual Vibe | Speed to Cart | Search Accuracy | Real-World Fit | The Thumb Test | Trust Signals | Overall Average |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| 1. | Louis Vuitton |
-| 2. | Chanel |
-| 3. | Hermes |
-| 4. | Nike |
-| 5. | Adidas |
-| 6. | Levis |
-| 7. | Balenciaga |
-| 8. | Gucci |
-| 9. | Dior |
-| 10. | Zara |
-| 11. | H & M |
-| 12. | Jack & Jones |
-| 13. | Zudio |
-| 14. | Puma |
-| 15. | Lacoste |
-| 16. | Prada |
-| 17. | Under Armour |
-| 18. | Tommy Hilfiger |
-| 19. | Burberry |
-| 20. | GAP |
-| 21. | U.S Polo Assn. |
-| 22. | Allen Solly |
-| 23. | Forever 21 |
-| 24. | Calvin Klein |
-| 25. | Biba |
+| 1. | Louis Vuitton | 10 |
+| 2. | Chanel | 10 |
+| 3. | Hermes | 10 |
+| 4. | Nike | 10 |
+| 5. | Adidas | 9 | 
+| 6. | Levis | 8 |
+| 7. | Balenciaga | 10 |
+| 8. | Gucci | 10 |
+| 9. | Dior | 10 |
+| 10. | Zara | 10 |
+| 11. | H & M | 8 |
+| 12. | Jack & Jones | 8 |
+| 13. | Zudio | 7 |
+| 14. | Puma | 9 |
+| 15. | Lacoste | 9 |
+| 16. | Prada | 10 |
+| 17. | Under Armour | 8 |
+| 18. | Tommy Hilfiger | 9 |
+| 19. | Burberry | 10 |
+| 20. | GAP | 7 |
+| 21. | U.S Polo Assn. | 8 |
+| 22. | Allen Solly | 8 |
+| 23. | Forever 21 | 7 |
+| 24. | Calvin Klein | 9 |
+| 25. | Biba | 8 |

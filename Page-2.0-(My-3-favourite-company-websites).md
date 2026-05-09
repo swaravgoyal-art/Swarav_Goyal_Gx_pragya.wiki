@@ -1,4 +1,5 @@
-*  |NIKE| :-
+*  |NIKE|
+|--------| :-
 1. It’s Smart: When you start typing in the search bar, it’s like it’s finishing your sentences. You find what you need in seconds.
 1. It’s Fast: You don’t have to wait for pages to load. Everything feels snappy and smooth, even on a slow phone.
 1. It’s Clean: It doesn’t feel cluttered. The photos are big and clear, making it easy to see exactly what you’re buying.

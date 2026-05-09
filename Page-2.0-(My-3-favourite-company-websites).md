@@ -1,8 +1,8 @@
 1. NIKE :-
--It’s Smart: When you start typing in the search bar, it’s like it’s finishing your sentences. You find what you need in seconds.
--It’s Fast: You don’t have to wait for pages to load. Everything feels snappy and smooth, even on a slow phone.
--It’s Clean: It doesn’t feel cluttered. The photos are big and clear, making it easy to see exactly what you’re buying.
--It’s Reliable: Everything from the "size guide" to the "checkout" works exactly how it should. You never feel confused or lost while shopping.
+1.It’s Smart: When you start typing in the search bar, it’s like it’s finishing your sentences. You find what you need in seconds.
+2.It’s Fast: You don’t have to wait for pages to load. Everything feels snappy and smooth, even on a slow phone.
+3.It’s Clean: It doesn’t feel cluttered. The photos are big and clear, making it easy to see exactly what you’re buying.
+4.It’s Reliable: Everything from the "size guide" to the "checkout" works exactly how it should. You never feel confused or lost while shopping.
 
 2. ADIDAS :- 
 -It’s Inclusive: Unlike brands that only show "perfect" athletes, Adidas shows people of all shapes, sizes and styles. It feels like it’s made for everyone.

@@ -5,7 +5,7 @@
 4.It’s Reliable: Everything from the "size guide" to the "checkout" works exactly how it should. You never feel confused or lost while shopping.
 
 2. ADIDAS :- 
--It’s Inclusive: Unlike brands that only show "perfect" athletes, Adidas shows people of all shapes, sizes and styles. It feels like it’s made for everyone.
+1. It’s Inclusive: Unlike brands that only show "perfect" athletes, Adidas shows people of all shapes, sizes and styles. It feels like it’s made for everyone.
 -It’s Cool but Simple: The design is trendy without being confusing. It’s easy to browse through "Originals" or "Performance" without feeling overwhelmed.
 -The "Hype" Factor: They are great at making you feel part of a club. If you like limited-edition sneakers or specific collabs, their site makes those feel special and easy to find.
 -Good Value: The site often makes it very clear where the deals are and what is "worth it," giving you a sense of getting great quality for your money.

@@ -1,1 +1,3 @@
-.
+1. NIKE
+2. ADIDAS
+3. LEVIS

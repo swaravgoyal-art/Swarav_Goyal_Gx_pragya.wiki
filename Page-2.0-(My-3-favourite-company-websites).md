@@ -12,6 +12,6 @@
 
 3. LEVIS :-
 1. No Guesswork: Their "Fit Finder" is like magic. It asks a few questions and tells you exactly which size to buy, so you don’t have to worry about returning things.
--Built to Last: The website looks and feels "tough" and classic. It gives you confidence that the clothes you’re buying won’t fall apart after two washes.
--Easy Browsing: They don’t try to be fancy or confusing. If you want "501 Jeans," you can find them in one click. It’s straightforward and respects your time.
--A Familiar Friend: Because they’ve been around forever, the site feels like a brand you can trust. It’s not trying to chase every weird trend; it stays true to what it’s good at.
+1. Built to Last: The website looks and feels "tough" and classic. It gives you confidence that the clothes you’re buying won’t fall apart after two washes.
+1. Easy Browsing: They don’t try to be fancy or confusing. If you want "501 Jeans," you can find them in one click. It’s straightforward and respects your time.
+1. A Familiar Friend: Because they’ve been around forever, the site feels like a brand you can trust. It’s not trying to chase every weird trend; it stays true to what it’s good at.

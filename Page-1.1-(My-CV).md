@@ -6,7 +6,7 @@
 
 ---
 
-## Summary
+## 📓 Summary
 A quick learner with excellent communication and teamwork skills.  
 Motivated 10th grade student with a strong academic record and proven ability to balance schoolwork with extracurricular activities.  
 
@@ -16,7 +16,7 @@ My goal is to clear JEE and become a successful engineer after graduating from I
 
 ---
 
-## Education
+## 🧑‍🎓 Education
 **The Orchid School, Baner, Pune**  
 - Grade 10 student  
 - Strong academic performance across all subjects  
@@ -26,7 +26,7 @@ My goal is to clear JEE and become a successful engineer after graduating from I
 
 ---
 
-## Skills
+## ✨ Skills
 - Good Memory  
 - Analytical Skills  
 - Problem-Solving Skills  
@@ -37,7 +37,7 @@ My goal is to clear JEE and become a successful engineer after graduating from I
 
 ---
 
-## Achievements
+## 🥇 Achievements
 - Gold Medal in IGKO Olympiad  
 - Silver Medal in NSO Olympiad  
 - Finland Math Student of the Year (2022–2023)  
@@ -48,14 +48,14 @@ My goal is to clear JEE and become a successful engineer after graduating from I
 
 ---
 
-## Hobbies
+## 😄 Hobbies
 1. Playing volleyball, cricket, and basketball  
 2. Reading books  
 3. Solving logical and critical reasoning questions  
 
 ---
 
-## Languages
+## 📜 Languages
 - English  
 - Hindi  
 - Marathi  
